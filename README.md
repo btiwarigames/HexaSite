@@ -21,3 +21,8 @@ python3 -m http.server 8000   # then open http://localhost:8000
 - **New app:** copy `hexaconnect/` to `<app>/`, add its card on the home page and its row on `privacy/`.
 - **Colours** are gamefeel_ui's (`HexaLibs/packages/gamefeel_ui/lib/src/colors.dart`); `assets/style.css` is the only stylesheet.
 - Links are relative, so the site works at `<user>.github.io/HexaSite/` and on a custom domain later.
+
+## App downloads
+PC builds are GitHub Releases of this repo, tagged `<app>-v<version>` (e.g. `hexaconnect-v0.1.0`), and linked from
+the app's Download section. Only built packages go here; app source stays in its private repo. HexaConnect's are
+made by `HexaConnect/tools/package_linux.sh`.

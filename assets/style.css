@@ -108,6 +108,9 @@ a.card:hover { text-decoration: none; transform: translateY(-3px); border-color:
 .feature { padding: 24px; border-radius: var(--radius); border: 1px solid var(--border); background: rgba(22, 22, 44, 0.6); }
 .feature h3 { margin: 0 0 6px; font-size: 18px; display: flex; align-items: center; gap: 10px; }
 .feature p { margin: 0; color: var(--muted); font-size: 15px; }
+.feature .btns { margin-top: 16px; }
+.cmd { margin: 12px 0 0; padding: 10px 12px; border-radius: 10px; background: var(--bg0); border: 1px solid var(--border);
+  font: 13px/1.5 ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; color: var(--text); white-space: pre-wrap; word-break: break-all; }
 .feature ul { margin: 10px 0 0; padding-left: 18px; color: var(--muted); font-size: 15px; }
 .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
 .facts { width: 100%; border-collapse: collapse; font-size: 15px; }

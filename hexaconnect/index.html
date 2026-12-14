@@ -29,10 +29,35 @@
           <h1>HexaConnect</h1>
           <p class="lead">Your phone becomes your PC's speaker, microphone and webcam. Near-zero delay, encrypted, free to use.</p>
           <div class="btns">
-            <a class="btn primary" href="privacy/">Privacy policy</a>
-            <a class="btn" href="#contact">Get help</a>
+            <a class="btn primary" href="#download">Download for Linux</a>
+            <a class="btn" href="privacy/">Privacy policy</a>
           </div>
         </div>
+      </section>
+
+      <section id="download">
+        <h2>Download the PC app</h2>
+        <p class="sub">Version 0.1.0 (preview) · Linux x64 · Ubuntu 22.04, Debian 12, Mint 21 or newer.
+          Windows is coming. The Android phone app is coming to Google Play.</p>
+        <div class="features">
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--purple)"></span>Debian / Ubuntu / Mint (.deb)</h3>
+            <p>Adds HexaConnect to your app menu and a <code>hexaconnect</code> command.</p>
+            <pre class="cmd">sudo apt install ./hexaconnect_0.1.0_amd64.deb</pre>
+            <div class="btns"><a class="btn primary" href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.1.0/hexaconnect_0.1.0_amd64.deb">Download .deb · 13 MB</a></div>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--cyan)"></span>Any Linux (.tar.gz)</h3>
+            <p>No install: unpack it and run the app from its folder.</p>
+            <pre class="cmd">tar xzf HexaConnect-0.1.0-linux-x64.tar.gz
+./HexaConnect-0.1.0-linux-x64/hexa_connect_host</pre>
+            <div class="btns"><a class="btn" href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.1.0/HexaConnect-0.1.0-linux-x64.tar.gz">Download .tar.gz · 17 MB</a></div>
+          </div>
+        </div>
+        <p class="sub" style="margin-top:20px">Speaker and microphone need PipeWire or PulseAudio. For the webcam the app
+          sets up v4l2loopback when you first turn the camera on and asks for your password.
+          <a href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.1.0/SHA256SUMS">Checksums</a> ·
+          <a href="https://github.com/btiwarigames/HexaSite/releases">All versions</a></p>
       </section>
 
       <section>
@@ -90,7 +115,7 @@
         <h2>Details</h2>
         <table class="facts">
           <tr><td>Phone</td><td>Android 8.0 or newer</td></tr>
-          <tr><td>PC</td><td>Linux and Windows (macOS and iOS later)</td></tr>
+          <tr><td>PC</td><td>Linux now (<a href="#download">download</a>), Windows next, macOS later</td></tr>
           <tr><td>Connection</td><td>Wi-Fi on the same network, or USB tethering</td></tr>
           <tr><td>Package</td><td><code>dev.hexaapps.connect</code></td></tr>
           <tr><td>Ads</td><td>None</td></tr>
