@@ -1,6 +1,7 @@
 # HexaSite
 
 The public Hexa Apps website: what each app is, and each app's privacy policy (the URL given to Google Play).
+Why it exists and what it must do: [PRODUCT.md](PRODUCT.md).
 Plain HTML and CSS, no build step, no scripts, no trackers, no external fonts. Served by GitHub Pages from `main` at https://btiwarigames.github.io/HexaSite/ (this repo is public; the app repos stay private).
 
 | Page | Path |
