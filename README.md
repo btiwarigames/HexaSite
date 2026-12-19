@@ -10,6 +10,7 @@ Plain HTML and CSS, no build step, no scripts, no trackers, no external fonts. S
 | Privacy index | `privacy/` |
 | HexaConnect | `hexaconnect/` |
 | HexaConnect privacy policy (Play Console) | `hexaconnect/privacy/` |
+| HexaConnect terms (Play Console, trader status) | `hexaconnect/terms/` |
 
 ## Preview
 ```sh
