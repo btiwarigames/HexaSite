@@ -25,5 +25,5 @@ python3 -m http.server 8000   # then open http://localhost:8000
 
 ## App downloads
 PC builds are GitHub Releases of this repo, tagged `<app>-v<version>` (e.g. `hexaconnect-v0.1.0`), and linked from
-the app's Download section. Only built packages go here; app source stays in its private repo. HexaConnect's are
-made by `HexaConnect/tools/package_linux.sh`.
+the app's Download section. Only built packages go here; app source stays in its private repo. How HexaConnect's
+are made: HexaConnect/README.md, "Release of the PC app".

@@ -29,7 +29,7 @@
           <h1>HexaConnect</h1>
           <p class="lead">Your phone becomes your PC's speaker, microphone and webcam. Near-zero delay, encrypted, free to use.</p>
           <div class="btns">
-            <a class="btn primary" href="#download">Download for Linux</a>
+            <a class="btn primary" href="#download">Download for PC</a>
             <a class="btn" href="privacy/">Privacy policy</a>
           </div>
         </div>
@@ -37,27 +37,37 @@
 
       <section id="download">
         <h2>Download the PC app</h2>
-        <p class="sub">Version 0.1.0 (preview) · Linux x64 · Ubuntu 22.04, Debian 12, Mint 21 or newer.
-          Windows is coming. The Android phone app is coming to Google Play.</p>
+        <p class="sub">Version 0.2.0 (preview) · Windows and Linux, 64-bit. The Android phone app it works with is
+          coming to Google Play.</p>
         <div class="features">
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--pink)"></span>Windows (.zip)</h3>
+            <p>Unzip it, then open <code>hexa_connect_host.exe</code>. Click "Install setup" once for the camera and
+              microphone.</p>
+            <p style="margin-top:10px">The app isn't signed yet, so Windows may warn about an unknown publisher: choose
+              More info, then Run anyway.</p>
+            <div class="btns"><a class="btn primary" href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.2.0/HexaConnect-0.2.0-windows-x64.zip">Download for Windows · 71 MB</a></div>
+          </div>
           <div class="feature">
             <h3><span class="dot" style="background:var(--purple)"></span>Debian / Ubuntu / Mint (.deb)</h3>
             <p>Adds HexaConnect to your app menu and a <code>hexaconnect</code> command.</p>
-            <pre class="cmd">sudo apt install ./hexaconnect_0.1.0_amd64.deb</pre>
-            <div class="btns"><a class="btn primary" href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.1.0/hexaconnect_0.1.0_amd64.deb">Download .deb · 13 MB</a></div>
+            <pre class="cmd">sudo apt install ./hexaconnect_0.2.0_amd64.deb</pre>
+            <div class="btns"><a class="btn primary" href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.2.0/hexaconnect_0.2.0_amd64.deb">Download .deb · 14 MB</a></div>
           </div>
           <div class="feature">
             <h3><span class="dot" style="background:var(--cyan)"></span>Any Linux (.tar.gz)</h3>
             <p>No install: unpack it and run the app from its folder.</p>
-            <pre class="cmd">tar xzf HexaConnect-0.1.0-linux-x64.tar.gz
-./HexaConnect-0.1.0-linux-x64/hexa_connect_host</pre>
-            <div class="btns"><a class="btn" href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.1.0/HexaConnect-0.1.0-linux-x64.tar.gz">Download .tar.gz · 17 MB</a></div>
+            <pre class="cmd">tar xzf HexaConnect-0.2.0-linux-x64.tar.gz
+./HexaConnect-0.2.0-linux-x64/hexa_connect_host</pre>
+            <div class="btns"><a class="btn" href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.2.0/HexaConnect-0.2.0-linux-x64.tar.gz">Download .tar.gz · 18 MB</a></div>
           </div>
         </div>
-        <p class="sub" style="margin-top:20px">Speaker and microphone need PipeWire or PulseAudio. For the webcam the app
-          sets up v4l2loopback when you first turn the camera on and asks for your password.
-          <a href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.1.0/SHA256SUMS">Checksums</a> ·
-          <a href="https://github.com/btiwarigames/HexaSite/releases">All versions</a></p>
+        <p class="sub" style="margin-top:20px"><b>Windows:</b> the webcam needs Windows 11. The microphone uses VB-CABLE by
+          VB-Audio (<a href="https://www.vb-cable.com">www.vb-cable.com</a>), a donationware, all participations are
+          welcome.<br>
+          <b>Linux:</b> Ubuntu 22.04, Debian 12, Mint 21 or newer, with PipeWire or PulseAudio. For the webcam the app sets
+          up v4l2loopback when you first turn the camera on and asks for your password.<br>
+          <a href="https://github.com/btiwarigames/HexaSite/releases/download/hexaconnect-v0.2.0/SHA256SUMS">Checksums</a> · <a href="https://github.com/btiwarigames/HexaSite/releases">All versions</a></p>
       </section>
 
       <section>
@@ -76,7 +86,7 @@
           </div>
           <div class="feature">
             <h3><span class="dot" style="background:var(--pink)"></span>Phone as PC microphone</h3>
-            <p>Your PC sees a normal microphone, "HexaConnect Microphone", that any app can use.</p>
+            <p>Your PC sees a normal microphone that any app can use: "HexaConnect Microphone" on Linux, "CABLE Output" on Windows.</p>
             <ul>
               <li>Noise suppression and auto level</li>
               <li>Mute from the phone</li>
@@ -116,7 +126,7 @@
         <h2>Details</h2>
         <table class="facts">
           <tr><td>Phone</td><td>Android 8.0 or newer</td></tr>
-          <tr><td>PC</td><td>Linux now (<a href="#download">download</a>), Windows next, macOS later</td></tr>
+          <tr><td>PC</td><td>Windows and Linux (<a href="#download">download</a>), macOS later</td></tr>
           <tr><td>Connection</td><td>Wi-Fi on the same network, or USB tethering</td></tr>
           <tr><td>Package</td><td><code>dev.hexaapps.connect</code></td></tr>
           <tr><td>Ads</td><td>None</td></tr>
