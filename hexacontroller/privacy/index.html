@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hexa Controller Privacy Policy · Hexa Apps</title>
+  <meta name="description" content="How Hexa Controller handles your data: what stays on your devices, what is used for purchases, and how to delete it.">
+  <meta name="theme-color" content="#0a0a14">
+  <link rel="icon" href="../../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../../assets/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="../../"><span class="hex"></span>Hexa Apps</a>
+      <ul>
+        <li><a href="../../hexaconnect/">HexaConnect</a></li>
+        <li><a href="../../privacy/">Privacy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <article class="wrap doc">
+      <h1>Hexa Controller Privacy Policy</h1>
+      <p class="meta">Effective (date of publishing) · Applies to the Hexa Controller phone app (<code>dev.hexaapps.controller</code>)
+        and the Hexa Controller PC app.</p>
+
+      <div class="summary">
+        <b>In short</b>
+        <ul>
+          <li>Your motion, touches and button presses go from your phone to your own PC directly, encrypted. They never
+            pass through our servers and we never record or store them.</li>
+          <li>No ads, no analytics, no tracking, no account, and we never sell your data.</li>
+          <li>If you buy Pro, we keep only what is needed to give you what you paid for on your devices.</li>
+          <li>You can ask us to delete your data at any time.</li>
+        </ul>
+      </div>
+
+      <h2>Who we are</h2>
+      <p>Hexa Controller is made by Hexa Apps ("we", "us"). This policy explains what data Hexa Controller uses, why,
+        who else handles it, and the choices you have. If you have a question, write to
+        <a href="mailto:btiwarigames@gmail.com">btiwarigames@gmail.com</a>.</p>
+
+      <h2>What stays between your phone and your PC</h2>
+      <p>Hexa Controller makes your phone work as a game controller, keyboard and mouse for your PC. To do that:</p>
+      <ul>
+        <li><b>Motion</b> (gyroscope and accelerometer) and <b>your touches</b> on the controller screen are sent
+          from your phone to your PC while you play.</li>
+        <li><b>Rumble</b> from your games is sent from your PC back to your phone.</li>
+      </ul>
+      <p>This travels over your own Wi-Fi network or USB cable, straight between your two devices, encrypted after you
+        pair them. In Bluetooth mode the phone talks to your PC as a standard Bluetooth controller. None of it is sent
+        to us or to anyone else, and Hexa Controller does not record or save it.</p>
+
+      <h2>What is stored on your devices</h2>
+      <ul>
+        <li>Your settings and your controller layouts.</li>
+        <li>Paired PCs: their names, network addresses and the encryption keys made when you paired them, so
+          they reconnect without pairing again.</li>
+        <li>Pro status: a signed token showing which paid features you own, so they work offline.</li>
+      </ul>
+      <p>These stay on your phone and PC. Uninstalling the app or clearing its data removes them.</p>
+
+      <h2>Permissions the phone app asks for</h2>
+      <table>
+        <tr><th>Permission</th><th>Why</th></tr>
+        <tr><td>Camera</td><td>Only to scan the pairing QR code your PC shows. The picture is read on the phone and is
+          not kept or sent anywhere.</td></tr>
+        <tr><td>Motion sensors</td><td>To turn tilting the phone into aiming and steering.</td></tr>
+        <tr><td>Bluetooth</td><td>Only for Bluetooth mode, where the phone shows itself to your PC as a controller.</td></tr>
+        <tr><td>Network access, Wi-Fi and network state</td><td>To find your PC on your network and connect to it, and,
+          for Pro, to reach the services described below.</td></tr>
+        <tr><td>Vibration, wake lock</td><td>For rumble, and to keep the screen on while you play.</td></tr>
+      </table>
+
+      <h2>Purchases (Hexa Controller Pro)</h2>
+      <p>Hexa Controller is free to use. To know whether you have Pro, the phone app asks RevenueCat and our server
+        when it starts, even if you never buy anything. It sends only a random app user id and a random id for this
+        install: no name, email or device id. If you subscribe to Hexa Controller Pro:</p>
+      <ul>
+        <li><b>Google Play</b> (or the <b>App Store</b> on iPhone) handles the payment. We never see your card or
+          payment details.</li>
+        <li><b>RevenueCat</b> checks what you have bought for us. It receives the random app user id and your purchase
+          records from the store. See the <a href="https://www.revenuecat.com/privacy">RevenueCat Privacy Policy</a>.</li>
+        <li><b>Our server</b> (run on Supabase) confirms your purchase and gives the app a signed token, which the app
+          also hands to your own PC so it can turn on Pro features there. To stop one purchase being shared with
+          everyone, the server keeps a list of the installs that fetched a paid token (a random id per install,
+          linked to your purchase).</li>
+      </ul>
+
+      <h2>What we don't do</h2>
+      <ul>
+        <li>No advertising and no ad ids.</li>
+        <li>No analytics, crash-reporting or tracking tools of our own. The QR scanner on Android uses Google's ML Kit
+          on the phone; see Google's privacy policy for what ML Kit itself reports.</li>
+        <li>No location, contacts, photos or files are read.</li>
+        <li>We never sell or rent your data, and never share it except with the providers named above to run the
+          features you use, or when the law requires us to.</li>
+      </ul>
+
+      <h2>Security</h2>
+      <p>Your phone and PC pair once, with a QR code or a short code you approve on the PC. Every session after that
+        is encrypted. Traffic to our server and to the providers above uses HTTPS. Signing keys are kept off the
+        devices and out of our code.</p>
+
+      <h2>How long we keep data</h2>
+      <ul>
+        <li>On your devices: until you uninstall the app or clear its data.</li>
+        <li>Purchase and install records: while your subscription is active, and then as long as the store and the law
+          require for purchase records.</li>
+      </ul>
+
+      <h2 id="delete">Delete your data</h2>
+      <p>The only data we hold is the random install record of a purchase. To have it deleted, email
+        <a href="mailto:btiwarigames@gmail.com?subject=Delete%20my%20Hexa%20Controller%20data">btiwarigames@gmail.com</a> with the subject
+        "Delete my data". We delete it within 30 days and confirm by email. Purchase records the store and RevenueCat
+        must keep for tax and legal reasons may stay with them. Deleting data does not cancel a subscription; cancel it
+        in Google Play or the App Store.</p>
+
+      <h2>Your rights</h2>
+      <p>Depending on where you live (for example under the GDPR or India's DPDP Act), you can ask to see, correct,
+        export or delete the data we hold about you, or object to how we use it. Write to us and we will answer within
+        30 days. You can also complain to your local data protection authority.</p>
+
+      <h2>Children</h2>
+      <p>Hexa Controller is not made for children under 13 and we do not knowingly collect data from them. If you think
+        a child has given us data, write to us and we will delete it.</p>
+
+      <h2>Changes to this policy</h2>
+      <p>If we change this policy we will update the date at the top of this page. If a change affects how we use data
+        you have already given us, we will tell you in the app before it applies.</p>
+
+      <h2 id="contact">Contact</h2>
+      <p>Hexa Apps · <a href="mailto:btiwarigames@gmail.com">btiwarigames@gmail.com</a></p>
+    </article>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Hexa Apps</span>
+      <nav>
+        <a href="../../">Home</a>
+        <a href="../../hexaconnect/">HexaConnect</a>
+        <a href="mailto:btiwarigames@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
