@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HexaGameCast · Hexa Apps</title>
+  <meta name="description" content="HexaGameCast mirrors your phone game to your PC and takes it live in a stream theme that looks made. No OBS to learn.">
+  <meta name="theme-color" content="#0a0a14">
+  <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="../assets/style.css">
+</head>
+<body>
+  <header class="nav">
+    <div class="wrap">
+      <a class="brand" href="../"><span class="hex"></span>Hexa Apps</a>
+      <ul>
+        <li><a href="../#apps">Apps</a></li>
+        <li><a href="privacy/">Privacy</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <div class="wrap">
+      <section class="app-hero">
+        <!-- App icon: swap assets/hexagamecast.png (512 px, square) when the new icon is approved. -->
+        <img src="../assets/hexagamecast.png" alt="HexaGameCast icon" width="112" height="112" style="box-shadow:0 20px 50px rgba(251,191,36,0.3)">
+        <div>
+          <h1>HexaGameCast</h1>
+          <p class="lead">Mirror your phone game to your PC and go live in a stream theme that looks made. No OBS to
+            learn, no account, free.</p>
+          <div class="btns">
+            <a class="btn primary" href="#download">Download for PC</a>
+            <a class="btn" href="privacy/">Privacy policy</a>
+          </div>
+        </div>
+      </section>
+
+      <section id="download">
+        <h2>Download the PC app</h2>
+        <p class="sub">Version 0.1.0 (preview) · Linux, 64-bit. Windows is coming. It works with the HexaGameCast
+          Android app, coming to Google Play: the phone sends its screen and game sound, the PC app does the stream.</p>
+        <div class="features">
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--yellow)"></span>Debian / Ubuntu / Mint (.deb)</h3>
+            <p>Adds HexaGameCast to your app menu and a <code>hexagamecast</code> command.</p>
+            <pre class="cmd">sudo apt install ./hexagamecast_0.1.0_amd64.deb</pre>
+            <div class="btns"><a class="btn primary" href="https://github.com/btiwarigames/HexaSite/releases/download/hexagamecast-v0.1.0/hexagamecast_0.1.0_amd64.deb">Download .deb · 19 MB</a></div>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--cyan)"></span>Any Linux (.tar.gz)</h3>
+            <p>No install: unpack it and run the app from its folder.</p>
+            <pre class="cmd">tar xzf HexaGameCast-0.1.0-linux-x64.tar.gz
+./HexaGameCast-0.1.0-linux-x64/hexa_mirror_host</pre>
+            <div class="btns"><a class="btn" href="https://github.com/btiwarigames/HexaSite/releases/download/hexagamecast-v0.1.0/HexaGameCast-0.1.0-linux-x64.tar.gz">Download .tar.gz · 26 MB</a></div>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--purple)"></span>Windows</h3>
+            <p>Coming soon. The Windows app is written and gets its first full test run before it is published here.</p>
+          </div>
+        </div>
+        <p class="sub" style="margin-top:20px"><b>Linux:</b> Ubuntu 22.04, Debian 12, Mint 21 or newer, with PipeWire or
+          PulseAudio. Going live and recording use your graphics card's encoder: NVIDIA (NVENC), or AMD and Intel
+          (VA-API).<br>
+          <a href="https://github.com/btiwarigames/HexaSite/releases/download/hexagamecast-v0.1.0/SHA256SUMS">Checksums</a> · <a href="https://github.com/btiwarigames/HexaSite/releases">All versions</a></p>
+      </section>
+
+      <section>
+        <h2>What it does</h2>
+        <p class="sub">Two apps that work together: one on your Android phone, one on your PC.</p>
+        <div class="features">
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--yellow)"></span>Screen mirroring built in</h3>
+            <p>Your phone's screen and the game's sound come to your PC, in step with each other.</p>
+            <ul>
+              <li>60 fps at your phone's own size</li>
+              <li>USB cable, no USB debugging needed, or Wi-Fi</li>
+              <li>Picks up again by itself if the cable or the app drops</li>
+            </ul>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--pink)"></span>A stream that looks made</h3>
+            <p>Themes with matching Starting soon, Live, Be right back and Ending screens.</p>
+            <ul>
+              <li>Your name, socials and colours, set once</li>
+              <li>Webcam, microphone and PC sound in the layout</li>
+              <li>Be right back comes on by itself if the phone drops</li>
+              <li>YouTube alerts for members, Super Chats and gifts</li>
+            </ul>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--cyan)"></span>Go live and record</h3>
+            <p>Sign in with YouTube or paste a stream key for any RTMP server.</p>
+            <ul>
+              <li>Record at the same time, from one encode</li>
+              <li>Hardware encoding on your graphics card</li>
+              <li>Stream health in plain words, YouTube chat in the studio</li>
+            </ul>
+          </div>
+          <div class="feature">
+            <h3><span class="dot" style="background:var(--green)"></span>Private and secure</h3>
+            <p>Pair a PC once with the 6-digit code it shows. Only paired PCs can connect, the stream is encrypted, and
+              your screen goes only to your own PC, never through our servers.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Details</h2>
+        <table class="facts">
+          <tr><td>Phone</td><td>Android 10 or newer</td></tr>
+          <tr><td>PC</td><td>Linux (<a href="#download">download</a>), Windows soon</td></tr>
+          <tr><td>Connection</td><td>USB cable, or Wi-Fi on the same network</td></tr>
+          <tr><td>Package</td><td><code>dev.hexaapps.gamecast</code></td></tr>
+          <tr><td>Price</td><td>Free. No ads, no in-app purchases.</td></tr>
+          <tr><td>Account</td><td>Not needed. YouTube sign-in is optional and stays on your PC.</td></tr>
+          <tr><td>Privacy</td><td><a href="privacy/">HexaGameCast privacy policy</a> · <a href="terms/">Terms</a></td></tr>
+        </table>
+      </section>
+
+      <section id="contact">
+        <h2>Help and contact</h2>
+        <p class="sub">Bugs, questions or privacy requests: <a href="mailto:btiwarigames@gmail.com?subject=HexaGameCast">btiwarigames@gmail.com</a>.</p>
+      </section>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Hexa Apps</span>
+      <nav>
+        <a href="../">Home</a>
+        <a href="privacy/">HexaGameCast privacy</a>
+        <a href="terms/">Terms</a>
+        <a href="mailto:btiwarigames@gmail.com">Contact</a>
+      </nav>
+    </div>
+  </footer>
+</body>
+</html>
