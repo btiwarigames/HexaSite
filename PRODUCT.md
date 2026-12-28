@@ -3,7 +3,7 @@
 Why this site exists, what it must do, and what is built. How to preview and the working rules are in
 [README.md](README.md). Standard: HexaLibs DOC_STANDARD.md.
 
-Status as of **2026-12-20**.
+Status as of **2026-12-28**.
 
 ## Why it exists
 In the owner's words: a simple, slick but good website for Hexa Apps that has all their privacy policies and
@@ -48,14 +48,16 @@ feels like part of the apps. Works on phones as well as desktops.
 ## Built
 | Part | Status | Where |
 |---|---|---|
-| Home: four apps (HexaConnect live; Hexa Controller, HexaGameCast, HexaClipper coming soon), promises, contact | ✅ | `index.html` |
+| Home: four apps (HexaConnect live, HexaGameCast PC preview; Hexa Controller and HexaClipper coming soon), each linked to its page, promises, contact | ✅ | `index.html` |
 | Privacy index, one row per app | ✅ | `privacy/` |
 | HexaConnect page: features, Free vs Pro, details, Windows and Linux download | ✅ | `hexaconnect/` |
 | HexaConnect privacy policy: phone ↔ PC link, on-device data, permissions, purchases, optional sign-in, deletion, rights | ✅ | `hexaconnect/privacy/` |
 | HexaConnect 0.2.0 for Windows (.zip) and Linux (.deb, .tar.gz), checksums | ✅ | Release `hexaconnect-v0.2.0`; Windows not signed yet |
 | Hexa Uploader privacy policy (our own YouTube upload tool; needed by Google sign-in) | ✅ | `hexauploader/privacy/` |
 | Hosting on GitHub Pages | ✅ | https://btiwarigames.github.io/HexaSite/ |
-| Pages and policies for Hexa Controller, HexaGameCast, HexaClipper | ⬜ | When each app nears release |
+| Pages, policies and terms for Hexa Controller, HexaGameCast, HexaClipper | ✅ | `hexacontroller/`, `hexagamecast/`, `hexaclipper/` |
+| Hexa Controller PC app download (Windows, Linux) | ⬜ | CI builds exist; the owner approves publishing |
+| HexaClipper PC app download | ⬜ | Later; phones first |
 | Custom domain | ⬜ | Optional, later |
 
 Legend: ✅ done · 🟡 in progress · ⬜ not started.

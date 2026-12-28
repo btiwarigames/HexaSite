@@ -11,6 +11,8 @@ Plain HTML and CSS, no build step, no scripts, no trackers, no external fonts. S
 | HexaConnect | `hexaconnect/` |
 | HexaConnect privacy policy (Play Console) | `hexaconnect/privacy/` |
 | HexaConnect terms (Play Console, trader status) | `hexaconnect/terms/` |
+| Hexa Controller, its privacy policy (Play Console) and terms | `hexacontroller/`, `hexacontroller/privacy/`, `hexacontroller/terms/` |
+| HexaClipper, its privacy policy (Play Console) and terms | `hexaclipper/`, `hexaclipper/privacy/`, `hexaclipper/terms/` |
 | HexaGameCast (PC download) | `hexagamecast/` |
 | HexaGameCast privacy policy (Play Console) and terms | `hexagamecast/privacy/`, `hexagamecast/terms/` |
 
