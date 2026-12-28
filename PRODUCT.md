@@ -53,6 +53,7 @@ feels like part of the apps. Works on phones as well as desktops.
 | HexaConnect page: features, Free vs Pro, details, Windows and Linux download | ✅ | `hexaconnect/` |
 | HexaConnect privacy policy: phone ↔ PC link, on-device data, permissions, purchases, optional sign-in, deletion, rights | ✅ | `hexaconnect/privacy/` |
 | HexaConnect 0.2.0 for Windows (.zip) and Linux (.deb, .tar.gz), checksums | ✅ | Release `hexaconnect-v0.2.0`; Windows not signed yet |
+| Hexa Uploader privacy policy (our own YouTube upload tool; needed by Google sign-in) | ✅ | `hexauploader/privacy/` |
 | Hosting on GitHub Pages | ✅ | https://btiwarigames.github.io/HexaSite/ |
 | Pages and policies for Hexa Controller, HexaGameCast, HexaClipper | ⬜ | When each app nears release |
 | Custom domain | ⬜ | Optional, later |
